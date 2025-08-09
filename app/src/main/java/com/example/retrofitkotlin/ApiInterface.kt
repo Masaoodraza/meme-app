@@ -5,6 +5,6 @@ import retrofit2.http.GET
 
 interface ApiInterface {
 
-    @GET("gimme")
+    @GET("gimme") // Api Url end point
     fun getData() :Call<responseDataClass>
 }
